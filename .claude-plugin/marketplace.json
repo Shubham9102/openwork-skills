@@ -1,0 +1,12 @@
+{
+  "name": "openwork-skills",
+  "owner": { "name": "Shubham Panchal", "url": "https://github.com/Shubham9102" },
+  "metadata": { "description": "Free, open source Claude skills for creators, marketers and brands." },
+  "plugins": [
+    {
+      "name": "openwork-skills",
+      "source": "./",
+      "description": "Short form editing, landing pages, funnels, email campaigns, UGC scripts, clipping, brand deal pitching and creator sourcing."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "openwork-skills",
+  "version": "0.1.0",
+  "description": "Practical marketing skills for Claude: short form editing, landing pages, funnels, email campaigns, UGC scripts, clipping, brand deal pitching and creator sourcing.",
+  "author": { "name": "Shubham Panchal", "url": "https://github.com/Shubham9102" },
+  "repository": "https://github.com/Shubham9102/openwork-skills",
+  "license": "MIT"
+}

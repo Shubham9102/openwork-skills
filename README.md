@@ -1,0 +1,57 @@
+# Openwork skills
+
+Eight free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for creators, marketers and brands.
+
+These are working playbooks, not courses. Each skill tells Claude what to ask you, what steps to follow, and what to hand back: a cut list, a landing page, a funnel, an email sequence, a pitch. Once a skill is installed, you describe the task in plain words and Claude loads the right skill on its own.
+
+Part of [Openwork](https://openwork.com), a platform where creators, brands, marketers and investors find each other.
+
+## The skills
+
+| Skill | What you get |
+|---|---|
+| [`short-form-video-editing`](skills/short-form-video-editing/SKILL.md) | The edit plan for a Reel, TikTok or Short: 3 hooks, a cut list with timings, caption style, sound levels and export settings. Includes ffmpeg commands, plus a way to diagnose a short that underperformed. |
+| [`content-clipping`](skills/content-clipping/SKILL.md) | The 10 best clip moments from a long-form transcript, scored, with hooks, captions and crop notes. It can also set up or join a clipping program that pays per 1K views. |
+| [`ugc-ad-scripts`](skills/ugc-ad-scripts/SKILL.md) | UGC scripts in a timed table, 5 hooks for each, a shot list and a brief for creators. Includes a plan for testing creatives. |
+| [`landing-page-builder`](skills/landing-page-builder/SKILL.md) | The offer, the copy and a working page in a single file, plus a 10-point launch checklist. It can also score an existing page for conversion. |
+| [`end-to-end-funnel`](skills/end-to-end-funnel/SKILL.md) | A full funnel matched to your price point: every stage with its benchmark, the unit economics, tracking, and a 14-day build plan. |
+| [`email-campaigns`](skills/email-campaigns/SKILL.md) | Sequences for welcome, launch, abandoned cart, trial activation and re-engagement, with the full copy, 3 subject lines per email, timing, and a deliverability checklist. |
+| [`brand-deal-pitching`](skills/brand-deal-pitching/SKILL.md) | For creators: a media kit, a rate card with the math shown, ways to find brands that are spending, pitch templates, replies for negotiating, and contract red flags. |
+| [`creator-sourcing-for-brands`](skills/creator-sourcing-for-brands/SKILL.md) | For brands: an ideal creator profile, a way to source and vet creators, outreach, briefs, ways to pay them (flat fee, per view, affiliate, ambassador), and ROI tracking. |
+
+## Install
+
+**Claude Code: one line**
+```bash
+curl -fsSL https://raw.githubusercontent.com/Shubham9102/openwork-skills/main/install.sh | bash
+```
+To install a single skill, add its name: `... | bash -s email-campaigns`
+
+**Claude Code: as a plugin (easy to update later)**
+```
+/plugin marketplace add Shubham9102/openwork-skills
+/plugin install openwork-skills@openwork-skills
+```
+
+**Claude app (web or desktop)**
+1. Download one skill folder as a zip, for example with [download-directory](https://download-directory.github.io/?url=https://github.com/Shubham9102/openwork-skills/tree/main/skills/email-campaigns), or clone the repo and zip the folder yourself.
+2. Go to **Settings → Capabilities**, turn on Skills, and click **Upload skill**.
+
+**No install**
+Open any `SKILL.md` and paste its contents into a Claude Project's instructions or at the start of a chat.
+
+## Try it
+
+After installing, ask Claude something like:
+- "Here's my podcast transcript, find the 10 best clips"
+- "Write a 5-email welcome sequence for my newsletter about personal finance"
+- "I have 60k followers and average 18k views per Reel. What should I charge a skincare brand?"
+- "Plan a funnel for a $297 course. I get about 4,000 visitors a month from Instagram"
+
+## Contributing
+
+Add a folder under `skills/` containing a `SKILL.md` with `name` and `description` front matter, then open a pull request. Good skills are specific: they ask for the inputs they need, follow a clear set of steps, and end in something the user can use right away.
+
+## License
+
+MIT
