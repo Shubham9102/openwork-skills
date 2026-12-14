@@ -1,6 +1,6 @@
 # Openwork skills
 
-Eight free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for creators, marketers and brands.
+Fourteen free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for marketing: GTM, launches, landing pages, email, Meta and Google ads, SEO, funnels and short form video. Browse them at [creatorebase.one/skills](https://creatorebase.one/skills).
 
 These are working playbooks, not courses. Each skill tells Claude what to ask you, what steps to follow, and what to hand back: a cut list, a landing page, a funnel, an email sequence, a pitch. Once a skill is installed, you describe the task in plain words and Claude loads the right skill on its own.
 
@@ -10,6 +10,12 @@ Part of [Openwork](https://openwork.com), a platform where creators, brands, mar
 
 | Skill | What you get |
 |---|---|
+| [`gtm-strategy`](skills/gtm-strategy/SKILL.md) | A go to market plan: ideal customer table, positioning, pricing check, channel scoring, a 90 day plan and the metrics that decide what to double down on. |
+| [`seven-day-launch`](skills/seven-day-launch/SKILL.md) | A day by day launch plan with the offer, 5 emails, 7 posts, DM templates, a launch day checklist and a post launch review. |
+| [`meta-ads`](skills/meta-ads/SKILL.md) | Facebook and Instagram campaigns: tracking check, account structure, creative briefs and copy, launch checklist, and decision rules for reading results. Also diagnoses struggling campaigns. |
+| [`google-ads`](skills/google-ads/SKILL.md) | Search campaigns: keywords by intent, negatives, ad groups, responsive search ads with character counts, extensions and a weekly optimisation routine. |
+| [`seo-content-engine`](skills/seo-content-engine/SKILL.md) | Technical fixes, topic research, clusters, an 8 to 12 week calendar, briefs and articles written for search and AI answers. |
+| [`funnel-automation`](skills/funnel-automation/SKILL.md) | A funnel map, tool choice (Zapier, Make or n8n), automation specs with error handling, the messages each sequence sends, and a test checklist. |
 | [`short-form-video-editing`](skills/short-form-video-editing/SKILL.md) | The edit plan for a Reel, TikTok or Short: 3 hooks, a cut list with timings, caption style, sound levels and export settings. Includes ffmpeg commands, plus a way to diagnose a short that underperformed. |
 | [`content-clipping`](skills/content-clipping/SKILL.md) | The 10 best clip moments from a long-form transcript, scored, with hooks, captions and crop notes. It can also set up or join a clipping program that pays per 1K views. |
 | [`ugc-ad-scripts`](skills/ugc-ad-scripts/SKILL.md) | UGC scripts in a timed table, 5 hooks for each, a shot list and a brief for creators. Includes a plan for testing creatives. |
