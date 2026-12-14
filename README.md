@@ -56,7 +56,7 @@ After installing, ask Claude something like:
 
 ## Contributing
 
-Add a folder under `skills/` containing a `SKILL.md` with `name` and `description` front matter, then open a pull request. Good skills are specific: they ask for the inputs they need, follow a clear set of steps, and end in something the user can use right away.
+Add a folder under `skills/` containing a `SKILL.md` with `name` and `description` front matter, and add a row for it to the table above. Run `bash scripts/validate.sh` before opening a pull request: it checks that each `name` matches its folder, each skill has a description and a README row, and `install.sh` still parses. Good skills are specific: they ask for the inputs they need, follow a clear set of steps, and end in something the user can use right away.
 
 ## License
 
