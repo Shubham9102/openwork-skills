@@ -1,6 +1,6 @@
 # Openwork skills
 
-Fourteen free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for marketing: GTM, launches, landing pages, email, Meta and Google ads, SEO, funnels and short form video. Browse them at [creatorebase.one/skills](https://creatorebase.one/skills).
+Fifteen free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for marketing: GTM, launches, landing pages, email, cold outreach, Meta and Google ads, SEO, funnels and short form video. Browse them at [creatorebase.one/skills](https://creatorebase.one/skills).
 
 These are working playbooks, not courses. Each skill tells Claude what to ask you, what steps to follow, and what to hand back: a cut list, a landing page, a funnel, an email sequence, a pitch. Once a skill is installed, you describe the task in plain words and Claude loads the right skill on its own.
 
@@ -22,6 +22,7 @@ Part of [Openwork](https://openwork.com), a platform where creators, brands, mar
 | [`landing-page-builder`](skills/landing-page-builder/SKILL.md) | The offer, the copy and a working page in a single file, plus a 10-point launch checklist. It can also score an existing page for conversion. |
 | [`end-to-end-funnel`](skills/end-to-end-funnel/SKILL.md) | A full funnel matched to your price point: every stage with its benchmark, the unit economics, tracking, and a 14-day build plan. |
 | [`email-campaigns`](skills/email-campaigns/SKILL.md) | Sequences for welcome, launch, abandoned cart, trial activation and re-engagement, with the full copy, 3 subject lines per email, timing, and a deliverability checklist. |
+| [`cold-email-outreach`](skills/cold-email-outreach/SKILL.md) | A cold email campaign: sending setup, a prospect list built on real signals, a 4 email sequence, reply templates, and a table for diagnosing campaigns that get no replies. |
 | [`brand-deal-pitching`](skills/brand-deal-pitching/SKILL.md) | For creators: a media kit, a rate card with the math shown, ways to find brands that are spending, pitch templates, replies for negotiating, and contract red flags. |
 | [`creator-sourcing-for-brands`](skills/creator-sourcing-for-brands/SKILL.md) | For brands: an ideal creator profile, a way to source and vet creators, outreach, briefs, ways to pay them (flat fee, per view, affiliate, ambassador), and ROI tracking. |
 
