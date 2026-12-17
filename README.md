@@ -1,6 +1,6 @@
 # Openwork skills
 
-Fifteen free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for marketing: GTM, launches, landing pages, email, cold outreach, Meta and Google ads, SEO, funnels and short form video. Browse them at [creatorebase.one/skills](https://creatorebase.one/skills).
+Sixteen free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for marketing: GTM, launches, landing pages, email, cold outreach, Meta and Google ads, SEO, funnels and short form video. Browse them at [creatorebase.one/skills](https://creatorebase.one/skills).
 
 These are working playbooks, not courses. Each skill tells Claude what to ask you, what steps to follow, and what to hand back: a cut list, a landing page, a funnel, an email sequence, a pitch. Once a skill is installed, you describe the task in plain words and Claude loads the right skill on its own.
 
@@ -11,6 +11,7 @@ Part of [Openwork](https://openwork.com), a platform where creators, brands, mar
 | Skill | What you get |
 |---|---|
 | [`gtm-strategy`](skills/gtm-strategy/SKILL.md) | A go to market plan: ideal customer table, positioning, pricing check, channel scoring, a 90 day plan and the metrics that decide what to double down on. |
+| [`customer-research-interviews`](skills/customer-research-interviews/SKILL.md) | Customer interviews from start to finish: who to talk to, recruiting messages, a timed question script, a note template, and a way to turn exact quotes into headlines, offers and channel choices. |
 | [`seven-day-launch`](skills/seven-day-launch/SKILL.md) | A day by day launch plan with the offer, 5 emails, 7 posts, DM templates, a launch day checklist and a post launch review. |
 | [`meta-ads`](skills/meta-ads/SKILL.md) | Facebook and Instagram campaigns: tracking check, account structure, creative briefs and copy, launch checklist, and decision rules for reading results. Also diagnoses struggling campaigns. |
 | [`google-ads`](skills/google-ads/SKILL.md) | Search campaigns: keywords by intent, negatives, ad groups, responsive search ads with character counts, extensions and a weekly optimisation routine. |

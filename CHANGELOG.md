@@ -2,6 +2,10 @@
 
 Dated log of changes to the skills and the repo. Newest first.
 
+## 2026-12-17
+
+- Added the `customer-research-interviews` skill: choosing who to talk to, recruiting messages, a question script, a note template, and grading findings before they change copy or offers.
+
 ## 2026-12-15
 
 - Added the `cold-email-outreach` skill: list building from real signals, a 4 email sequence, reply templates and a troubleshooting table.
