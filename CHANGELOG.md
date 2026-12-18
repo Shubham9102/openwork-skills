@@ -2,6 +2,10 @@
 
 Dated log of changes to the skills and the repo. Newest first.
 
+## 2026-12-18
+
+- Added the `positioning-and-messaging` skill: alternatives, differentiated value, best fit segment, market frame, a positioning statement and a messaging guide with channel copy blocks.
+
 ## 2026-12-17
 
 - Added the `customer-research-interviews` skill: choosing who to talk to, recruiting messages, a question script, a note template, and grading findings before they change copy or offers.
