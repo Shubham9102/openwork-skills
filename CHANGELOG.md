@@ -2,6 +2,10 @@
 
 Dated log of changes to the skills and the repo. Newest first.
 
+## 2026-12-20
+
+- Added the `lead-magnet-builder` skill: picking the first step problem, format and title, writing the resource, opt-in and thank you pages, the delivery email, bridge emails to the paid offer, and metrics with troubleshooting.
+
 ## 2026-12-18
 
 - Added the `positioning-and-messaging` skill: alternatives, differentiated value, best fit segment, market frame, a positioning statement and a messaging guide with channel copy blocks.
