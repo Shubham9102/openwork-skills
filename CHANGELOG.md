@@ -2,6 +2,10 @@
 
 Dated log of changes to the skills and the repo. Newest first.
 
+## 2026-12-22
+
+- Added the `competitor-analysis` skill: building the competitor set from buyer evidence, a sourced research checklist, a comparison grid, gaps to own, battlecards, an action list and monthly tracking.
+
 ## 2026-12-20
 
 - Added the `lead-magnet-builder` skill: picking the first step problem, format and title, writing the resource, opt-in and thank you pages, the delivery email, bridge emails to the paid offer, and metrics with troubleshooting.
