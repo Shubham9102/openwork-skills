@@ -1,6 +1,6 @@
 # Openwork skills
 
-Nineteen free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for marketing: GTM, positioning, competitor analysis, launches, landing pages, email, lead magnets, cold outreach, Meta and Google ads, SEO, funnels and short form video. Browse them at [creatorebase.one/skills](https://creatorebase.one/skills).
+Twenty free, open source [Claude skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for marketing: GTM, positioning, competitor analysis, case studies, launches, landing pages, email, lead magnets, cold outreach, Meta and Google ads, SEO, funnels and short form video. Browse them at [creatorebase.one/skills](https://creatorebase.one/skills).
 
 These are working playbooks, not courses. Each skill tells Claude what to ask you, what steps to follow, and what to hand back: a cut list, a landing page, a funnel, an email sequence, a pitch. Once a skill is installed, you describe the task in plain words and Claude loads the right skill on its own.
 
@@ -14,6 +14,7 @@ Part of [Openwork](https://openwork.com), a platform where creators, brands, mar
 | [`customer-research-interviews`](skills/customer-research-interviews/SKILL.md) | Customer interviews from start to finish: who to talk to, recruiting messages, a timed question script, a note template, and a way to turn exact quotes into headlines, offers and channel choices. |
 | [`positioning-and-messaging`](skills/positioning-and-messaging/SKILL.md) | Positioning and a messaging guide: the real alternatives, the value only you offer, the best fit segment, a positioning statement, message pillars with proof, objection answers and copy blocks for each channel. |
 | [`competitor-analysis`](skills/competitor-analysis/SKILL.md) | A competitor teardown from public sources and buyer words: the real competitor set, a comparison grid with sources, gaps you can own, sales battlecards, a ranked action list and a monthly tracking checklist. |
+| [`case-study-writer`](skills/case-study-writer/SKILL.md) | A customer case study from start to finish: choosing the customer, the permission request, interview questions, a fact check table, the written story, a sign off message, and short proof for pages, emails, ads and sales calls. |
 | [`seven-day-launch`](skills/seven-day-launch/SKILL.md) | A day by day launch plan with the offer, 5 emails, 7 posts, DM templates, a launch day checklist and a post launch review. |
 | [`meta-ads`](skills/meta-ads/SKILL.md) | Facebook and Instagram campaigns: tracking check, account structure, creative briefs and copy, launch checklist, and decision rules for reading results. Also diagnoses struggling campaigns. |
 | [`google-ads`](skills/google-ads/SKILL.md) | Search campaigns: keywords by intent, negatives, ad groups, responsive search ads with character counts, extensions and a weekly optimisation routine. |

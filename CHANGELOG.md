@@ -2,6 +2,10 @@
 
 Dated log of changes to the skills and the repo. Newest first.
 
+## 2026-12-26
+
+- Added the `case-study-writer` skill: choosing the customer, permission and sign off messages, an interview guide, a fact check table, a story template, and short proof assets for other channels.
+
 ## 2026-12-22
 
 - Added the `competitor-analysis` skill: building the competitor set from buyer evidence, a sourced research checklist, a comparison grid, gaps to own, battlecards, an action list and monthly tracking.
